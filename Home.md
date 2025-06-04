@@ -16,7 +16,9 @@ ssh-add ~/.ssh/id_ed25519
  ``` 
 ## Github
  ```
-git remote add origin git@github.com:stevendevs/joinjonb-rails-app.git
+ git remote add origin git@github.com:stevendevs/joinjob-app.git
+
+git push -u origin main
   git status
  git add .
  git commit -m "" 
