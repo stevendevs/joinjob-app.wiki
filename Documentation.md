@@ -1716,6 +1716,11 @@ rails g pundit:install
 
 ```
 crea un neo pundit police
+
+```
+rails g pundit:policy course
+```
+
 `joinjob-rails-app\app\controllers\application_controller.rb`
 ```
 
@@ -1752,6 +1757,9 @@ class ApplicationController < ActionController::Base
   
 end
 ```
+
+
+
 
 # 54. gem pundit - authorization for courses
 
